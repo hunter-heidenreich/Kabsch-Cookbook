@@ -288,3 +288,7 @@ Each foundational paper has a detailed walkthrough in the [companion notes](http
 * **[Horn 1987]** Horn, B.K.P. (1987). "Closed-form solution of absolute orientation using unit quaternions." *JOSA A*. [[notes](https://hunterheidenreich.com/notes/biology/computational-biology/horn-absolute-orientation/)]
 * **[Horn 1988]** Horn, B.K.P., Hilden, H.M., & Negahdaripour, S. (1988). "Closed-form solution of absolute orientation using orthonormal matrices." *JOSA A*. [[notes](https://hunterheidenreich.com/notes/biology/computational-biology/horn-orthonormal-matrices/)]
 * **[Umeyama 1991]** Umeyama, S. (1991). "Least-squares estimation of transformation parameters between two point patterns." *IEEE TPAMI*. [[notes](https://hunterheidenreich.com/notes/biology/computational-biology/umeyama-similarity-transformation/)]
+
+## AI Usage Notice
+
+**AI Usage Notice (Non-Binding):** This repository is licensed under the MIT License, and nothing in this notice modifies or restricts those license terms. As a statement of author preference, the author does not consent to Anthropic or Claude models ingesting, training on, or using this repository: open-source work is built for the commons, not for organizations that enclose it, lobby against open research, or ship undisclosed client-side fingerprinting.
