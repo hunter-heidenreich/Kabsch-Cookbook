@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here.
 
+## [0.4.2](https://github.com/hunter-heidenreich/Kabsch-Cookbook/compare/v0.4.1...v0.4.2) (2026-12-30)
+
+
+### Documentation
+
+* add non-binding AI usage notice to README ([b7a4f6d](https://github.com/hunter-heidenreich/Kabsch-Cookbook/commit/b7a4f6d2bbcccbdc3f6547906ed7edcb8b992c86))
+* bump pinned install to v0.4.1 ([b975cb4](https://github.com/hunter-heidenreich/Kabsch-Cookbook/commit/b975cb4334617d6f0330c1e622dfaed2ad9d8ad1))
+
 ## [0.4.1](https://github.com/hunter-heidenreich/Kabsch-Cookbook/compare/v0.4.0...v0.4.1) (2026-05-30)
 
 
